@@ -12,16 +12,16 @@ Apache-2.0   github.com/anacrolix/btree v0.1.1  https://pkg.go.dev/github.com/an
 MIT          github.com/anacrolix/chansync v0.8.0  https://pkg.go.dev/github.com/anacrolix/chansync@v0.8.0
 MPL-2.0      github.com/anacrolix/dht/v2 v2.23.1-0.20260525063928-ec3a9bd99456  https://pkg.go.dev/github.com/anacrolix/dht/v2@v2.23.1-0.20260525063928-ec3a9bd99456
 MIT          github.com/anacrolix/envpprof v1.4.0  https://pkg.go.dev/github.com/anacrolix/envpprof@v1.4.0
-MPL-2.0      github.com/anacrolix/generics v0.2.0  https://pkg.go.dev/github.com/anacrolix/generics@v0.2.0
+MPL-2.0      github.com/anacrolix/generics v0.3.0  https://pkg.go.dev/github.com/anacrolix/generics@v0.3.0
 MIT          github.com/anacrolix/go-utp v0.0.0-20260908033909-9f1664acf866  https://pkg.go.dev/github.com/anacrolix/go-utp@v0.0.0-20260908033909-9f1664acf866
 MPL-2.0      github.com/anacrolix/log v0.17.1-0.20251118025802-918f1157b7bb  https://pkg.go.dev/github.com/anacrolix/log@v0.17.1-0.20251118025802-918f1157b7bb
 MIT          github.com/anacrolix/missinggo v1.3.0  https://pkg.go.dev/github.com/anacrolix/missinggo@v1.3.0
 MIT          github.com/anacrolix/missinggo/perf v1.0.0  https://pkg.go.dev/github.com/anacrolix/missinggo/perf@v1.0.0
-MIT          github.com/anacrolix/missinggo/v2 v2.12.0  https://pkg.go.dev/github.com/anacrolix/missinggo/v2@v2.12.0
-MPL-2.0      github.com/anacrolix/multiless v0.4.0  https://pkg.go.dev/github.com/anacrolix/multiless@v0.4.0
+MIT          github.com/anacrolix/missinggo/v2 v2.13.0  https://pkg.go.dev/github.com/anacrolix/missinggo/v2@v2.13.0
+MPL-2.0      github.com/anacrolix/multiless v0.5.0  https://pkg.go.dev/github.com/anacrolix/multiless@v0.5.0
 MIT          github.com/anacrolix/stm v0.5.0  https://pkg.go.dev/github.com/anacrolix/stm@v0.5.0
 MPL-2.0      github.com/anacrolix/sync v0.5.5-0.20251119100342-d78dd1f686f1  https://pkg.go.dev/github.com/anacrolix/sync@v0.5.5-0.20251119100342-d78dd1f686f1
-MPL-2.0      github.com/anacrolix/torrent v1.63.0  https://pkg.go.dev/github.com/anacrolix/torrent@v1.63.0
+MPL-2.0      github.com/anacrolix/torrent v1.66.0  https://pkg.go.dev/github.com/anacrolix/torrent@v1.66.0
 MPL-2.0      github.com/anacrolix/upnp v0.1.4  https://pkg.go.dev/github.com/anacrolix/upnp@v0.1.4
 BSD          github.com/bahlo/generic-list-go v0.2.0  https://pkg.go.dev/github.com/bahlo/generic-list-go@v0.2.0
 MIT          github.com/benbjohnson/immutable v0.4.1-0.20221220213129-8932b999621d  https://pkg.go.dev/github.com/benbjohnson/immutable@v0.4.1-0.20221220213129-8932b999621d
@@ -35,7 +35,6 @@ BSD          github.com/edsrzf/mmap-go v1.1.0  https://pkg.go.dev/github.com/eds
 Apache-2.0   github.com/go-logr/logr v1.4.4  https://pkg.go.dev/github.com/go-logr/logr@v1.4.4
 Apache-2.0   github.com/go-logr/stdr v1.2.2  https://pkg.go.dev/github.com/go-logr/stdr@v1.2.2
 Apache-2.0   github.com/google/btree v1.1.2  https://pkg.go.dev/github.com/google/btree@v1.1.2
-BSD          github.com/google/go-cmp v0.7.0  https://pkg.go.dev/github.com/google/go-cmp@v0.7.0
 BSD          github.com/google/uuid v1.6.0  https://pkg.go.dev/github.com/google/uuid@v1.6.0
 MIT          github.com/huandu/xstrings v1.3.2  https://pkg.go.dev/github.com/huandu/xstrings@v1.3.2
 MIT          github.com/jchv/go-webview2 v0.0.0-20260205173254-56598839c808  https://pkg.go.dev/github.com/jchv/go-webview2@v0.0.0-20260205173254-56598839c808
@@ -46,7 +45,7 @@ Apache-2.0   github.com/mschoch/smat v0.2.0  https://pkg.go.dev/github.com/mscho
 MIT          github.com/multiformats/go-multihash v0.2.3  https://pkg.go.dev/github.com/multiformats/go-multihash@v0.2.3
 MIT          github.com/multiformats/go-varint v0.0.6  https://pkg.go.dev/github.com/multiformats/go-varint@v0.0.6
 MIT          github.com/pion/datachannel v1.5.9  https://pkg.go.dev/github.com/pion/datachannel@v1.5.9
-MIT          github.com/pion/dtls/v3 v3.1.15  https://pkg.go.dev/github.com/pion/dtls/v3@v3.1.15
+MIT          github.com/pion/dtls/v3 v3.1.16  https://pkg.go.dev/github.com/pion/dtls/v3@v3.1.16
 MIT          github.com/pion/ice/v4 v4.0.2  https://pkg.go.dev/github.com/pion/ice/v4@v4.0.2
 MIT          github.com/pion/interceptor v0.1.40  https://pkg.go.dev/github.com/pion/interceptor@v0.1.40
 MIT          github.com/pion/logging v0.2.4  https://pkg.go.dev/github.com/pion/logging@v0.2.4
@@ -79,8 +78,8 @@ BSD          golang.org/x/crypto v0.60.0  https://pkg.go.dev/golang.org/x/crypto
 BSD          golang.org/x/exp v0.0.0-20251113190631-e25ba8c21ef6  https://pkg.go.dev/golang.org/x/exp@v0.0.0-20251113190631-e25ba8c21ef6
 BSD          golang.org/x/net v0.64.0  https://pkg.go.dev/golang.org/x/net@v0.64.0
 BSD          golang.org/x/sync v0.25.0  https://pkg.go.dev/golang.org/x/sync@v0.25.0
-BSD          golang.org/x/sys v0.50.0  https://pkg.go.dev/golang.org/x/sys@v0.50.0
-BSD          golang.org/x/text v0.44.0  https://pkg.go.dev/golang.org/x/text@v0.44.0
+BSD          golang.org/x/sys v0.51.0  https://pkg.go.dev/golang.org/x/sys@v0.51.0
+BSD          golang.org/x/text v0.45.0  https://pkg.go.dev/golang.org/x/text@v0.45.0
 BSD          golang.org/x/time v0.16.0  https://pkg.go.dev/golang.org/x/time@v0.16.0
 MIT          lukechampine.com/blake3 v1.1.6  https://pkg.go.dev/lukechampine.com/blake3@v1.1.6
 
@@ -1182,7 +1181,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ==============================================================================
-github.com/anacrolix/generics v0.2.0 - LICENSE
+github.com/anacrolix/generics v0.3.0 - LICENSE
 ==============================================================================
 
 Mozilla Public License Version 2.0
@@ -2014,7 +2013,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ==============================================================================
-github.com/anacrolix/missinggo/v2 v2.12.0 - LICENSE
+github.com/anacrolix/missinggo/v2 v2.13.0 - LICENSE
 ==============================================================================
 
 The MIT License (MIT)
@@ -2040,7 +2039,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ==============================================================================
-github.com/anacrolix/multiless v0.4.0 - LICENCE
+github.com/anacrolix/multiless v0.5.0 - LICENCE
 ==============================================================================
 
 Mozilla Public License Version 2.0
@@ -2822,7 +2821,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
   defined by the Mozilla Public License, v. 2.0.
 
 ==============================================================================
-github.com/anacrolix/torrent v1.63.0 - LICENSE
+github.com/anacrolix/torrent v1.66.0 - LICENSE
 ==============================================================================
 
 Mozilla Public License Version 2.0
@@ -4435,38 +4434,6 @@ Apache License
    limitations under the License.
 
 ==============================================================================
-github.com/google/go-cmp v0.7.0 - LICENSE
-==============================================================================
-
-Copyright (c) 2017 The Go Authors. All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are
-met:
-
-   * Redistributions of source code must retain the above copyright
-notice, this list of conditions and the following disclaimer.
-   * Redistributions in binary form must reproduce the above
-copyright notice, this list of conditions and the following disclaimer
-in the documentation and/or other materials provided with the
-distribution.
-   * Neither the name of Google Inc. nor the names of its
-contributors may be used to endorse or promote products derived from
-this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
-"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
-LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
-A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
-OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
-LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
-DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
-THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
-(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
-
-==============================================================================
 github.com/google/uuid v1.6.0 - LICENSE
 ==============================================================================
 
@@ -4890,7 +4857,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
-github.com/pion/dtls/v3 v3.1.15 - LICENSE
+github.com/pion/dtls/v3 v3.1.16 - LICENSE
 ==============================================================================
 
 MIT License
@@ -6620,7 +6587,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
-golang.org/x/sys v0.50.0 - LICENSE
+golang.org/x/sys v0.51.0 - LICENSE
 ==============================================================================
 
 Copyright 2009 The Go Authors.
@@ -6652,7 +6619,7 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 ==============================================================================
-golang.org/x/text v0.44.0 - LICENSE
+golang.org/x/text v0.45.0 - LICENSE
 ==============================================================================
 
 Copyright 2009 The Go Authors.

@@ -135,7 +135,7 @@ are the references used in the project's security analysis.
 | V-21 Deletion with retries if an antivirus holds the file | 🟡 Done for removal; quarantine is not detected | `removeWithRetry` |
 | V-22 `.part` files until completion | ✅ Library default (sparse files not set) | |
 | Clean shutdown on Windows logoff or shutdown (`WM_QUERYENDSESSION`/`WM_ENDSESSION`): `running.lock`, `instance.json` (with the token) and the WebView2 profile are not left on disk | ✅ Done | `main.go` |
-| Dependencies: anacrolix/torrent v1.63.0 (with otel updated), x/net v0.64.0, Go 1.27.5 | ✅ Done. `govulncheck` finds no vulnerabilities (GO-2026-7037, 7038, 7039, 7049, 7051 and 7052 fixed by go1.27.5 and x/net v0.64.0) | `go.mod` |
+| Dependencies: anacrolix/torrent v1.66.0 (with otel updated), x/net v0.64.0, Go 1.27.5 | ✅ Done. `govulncheck` finds no vulnerabilities (GO-2026-7037, 7038, 7039, 7049, 7051 and 7052 fixed by go1.27.5 and x/net v0.64.0) | `go.mod` |
 | A-05 Tray icon: the X hides to the tray, "Open SirThor" / "Exit" menu, icon restored if Explorer restarts | ✅ Done | `tray.go` |
 
 **Tests and CI.** 73 tests written with the standard `testing` package alone, no test framework (coverage about 44%),
