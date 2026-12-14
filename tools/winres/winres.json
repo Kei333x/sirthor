@@ -9,7 +9,7 @@
       "0409": {
         "identity": {
           "name": "SirThor",
-          "version": "0.2.0.0"
+          "version": "0.2.1.0"
         },
         "description": "SirThor - BitTorrent client",
         "minimum-os": "win10",
@@ -33,22 +33,22 @@
     "#1": {
       "0000": {
         "fixed": {
-          "file_version": "0.2.0.0",
-          "product_version": "0.2.0.0"
+          "file_version": "0.2.1.0",
+          "product_version": "0.2.1.0"
         },
         "info": {
           "0409": {
             "Comments": "",
             "CompanyName": "",
             "FileDescription": "SirThor - BitTorrent client",
-            "FileVersion": "0.2.0",
+            "FileVersion": "0.2.1",
             "InternalName": "SirThor",
             "LegalCopyright": "",
             "LegalTrademarks": "",
             "OriginalFilename": "SirThor.exe",
             "PrivateBuild": "",
             "ProductName": "SirThor",
-            "ProductVersion": "0.2.0",
+            "ProductVersion": "0.2.1",
             "SpecialBuild": ""
           }
         }
