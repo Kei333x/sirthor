@@ -1,0 +1,9 @@
+build/
+*.exe
+*.torrent
+*.part
+*.lnk
+/Dati/
+/Download/
+/Data/
+/Downloads/

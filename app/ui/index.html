@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SirThor</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Crect width='256' height='256' rx='48' fill='%231c6fb8'/%3E%3Cpath fill='%23ffffff' d='M48 32L208 32L224 48L224 112L208 128L48 128L32 112L32 48ZM112 120L144 120L144 200L112 200ZM104 192L152 192L160 200L160 216L152 224L104 224L96 216L96 200Z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><rect width="256" height="256" rx="48" fill="#1c6fb8"/><path fill="#ffffff" d="M48 32L208 32L224 48L224 112L208 128L48 128L32 112L32 48ZM112 120L144 120L144 200L112 200ZM104 192L152 192L160 200L160 216L152 224L104 224L96 216L96 200Z"/></svg>
+    <h1 translate="no">SirThor</h1>
+  </div>
+  <span id="net" class="chip" role="status">Starting…</span>
+  <span id="myip" class="ip mono" translate="no" aria-live="polite" hidden></span>
+  <button id="eye" class="btn ghost icon" type="button" aria-pressed="false" aria-describedby="eye-note"
+    title="Show your public IP. It is requested from api.ipify.org (or icanhazip.com, if the first does not answer) only when you click, through the VPN if it is active.">
+    <span class="sr">Public IP</span>
+  </button>
+  <span id="eye-note" hidden>Requested from api.ipify.org (or icanhazip.com, if the first does not answer) only when you turn it on, through the VPN if it is active.</span>
+  <button id="open-settings" class="btn ghost" type="button">Settings</button>
+</header>
+
+<main>
+  <form id="add-form" class="add" autocomplete="off">
+    <label for="magnet" class="sr">Magnet link</label>
+    <input id="magnet" name="magnet" type="text" inputmode="url" autocomplete="off" aria-describedby="add-error" aria-invalid="false" placeholder="Paste a magnet link (magnet:?xt=urn:btih:…)" spellcheck="false">
+    <button id="add-btn" class="btn primary" type="submit">Add</button>
+    <button id="open-torrent" class="btn" type="button">Open .torrent</button>
+    <input id="torrent-file" type="file" accept=".torrent,application/x-bittorrent" hidden>
+  </form>
+  <p id="add-error" class="error" role="alert" hidden></p>
+
+  <div id="banner" class="banner" hidden>
+    <span id="banner-text"></span>
+    <button id="banner-close" class="btn small" type="button" aria-label="Close the notice">Close</button>
+  </div>
+  <div id="pending"></div>
+
+  <section id="list" aria-label="Torrents"></section>
+  <div id="live" class="sr" role="status" aria-live="polite"></div>
+  <div id="empty" class="empty">
+    <p id="empty-title" class="empty-title">Loading…</p>
+    <p id="empty-text"></p>
+    <button id="empty-retry" class="btn" type="button" hidden>Retry</button>
+  </div>
+</main>
+
+<div id="drop" class="drop" hidden><p>Drop a .torrent file or a magnet link</p></div>
+
+<dialog id="settings">
+  <form id="settings-form">
+    <h2>Settings</h2>
+
+    <fieldset>
+      <legend>Downloads</legend>
+      <label for="s-dir">Download folder</label>
+      <div class="row">
+        <input id="s-dir" name="download-dir" type="text" autocomplete="off" readonly>
+        <button id="s-pick" class="btn" type="button">Change…</button>
+      </div>
+      <div class="grid2">
+        <div><label for="s-down">Download limit (KB/s, 0 = none)</label><input id="s-down" name="down-kbps" type="number" inputmode="numeric" autocomplete="off" required min="0" max="1000000" step="1" aria-describedby="settings-error"></div>
+        <div><label for="s-up">Upload limit (KB/s, 0 = none)</label><input id="s-up" name="up-kbps" type="number" inputmode="numeric" autocomplete="off" required min="0" max="1000000" step="1" aria-describedby="settings-error"></div>
+      </div>
+      <label for="s-seed">After downloading</label>
+      <select id="s-seed">
+        <option value="stop">Stop seeding</option>
+        <option value="ratio">Seed until ratio 1.0 (recommended)</option>
+        <option value="forever">Keep seeding</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Privacy</legend>
+      <label for="s-vpn">Kill switch: VPN adapter</label>
+      <select id="s-vpn"></select>
+      <p class="hint">With an adapter selected, all of the app's traffic (peers, trackers, DHT, DNS) leaves only through it. If the VPN disconnects, downloads stop.</p>
+      <label class="check"><input id="s-reqvpn" type="checkbox"> Never download without the VPN</label>
+      <label for="s-enc">Protocol encryption</label>
+      <select id="s-enc">
+        <option value="preferred">Preferred (more peers)</option>
+        <option value="required">Required (never unencrypted)</option>
+      </select>
+      <label class="check"><input id="s-dht" type="checkbox"> DHT and PEX (needed by many magnet links)</label>
+      <label class="check"><input id="s-lan" type="checkbox"> Allow peers on your local network</label>
+      <label class="check"><input id="s-incog" type="checkbox"> Incognito mode (no history saved)</label>
+      <div class="grid2">
+        <div><label for="s-port">Port (0 = random at every start, otherwise 1024-65535)</label><input id="s-port" name="listen-port" type="number" inputmode="numeric" autocomplete="off" required min="0" max="65535" step="1" aria-describedby="settings-error"></div>
+        <div><label for="s-block">IP blocklist (file path, optional)</label><input id="s-block" name="blocklist" type="text" autocomplete="off" spellcheck="false"></div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>System</legend>
+      <div class="row wrap">
+        <button id="s-magnet" class="btn" type="button">Open magnet links with this app</button>
+        <span id="s-magnet-state" class="hint" aria-live="polite"></span>
+      </div>
+      <p id="s-vlc" class="hint"></p>
+      <div class="row wrap">
+        <button id="s-clear" class="btn danger" type="button">Clear history</button>
+        <span id="s-clear-confirm" role="group" aria-label="Confirm clearing the history" hidden>
+          Removes the torrent list and its data (not the downloaded files).
+          <button id="s-clear-yes" class="btn danger" type="button">Yes, clear</button>
+          <button id="s-clear-no" class="btn" type="button">Cancel</button>
+        </span>
+      </div>
+    </fieldset>
+
+    <p id="settings-error" class="error" role="alert" hidden></p>
+    <div id="s-incog-confirm" class="row wrap" role="group" aria-label="Confirm leaving incognito mode" aria-describedby="s-incog-text" hidden>
+      <span id="s-incog-text"></span>
+      <button id="s-incog-yes" class="btn danger" type="button">Leave incognito mode and save</button>
+      <button id="s-incog-no" class="btn" type="button">Cancel</button>
+    </div>
+    <div class="actions">
+      <button id="s-close" class="btn" type="button">Close</button>
+      <button id="s-save" class="btn primary" type="submit">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="remove">
+  <form method="dialog">
+    <h2>Remove the torrent?</h2>
+    <p id="remove-name" class="mono" translate="no"></p>
+    <label class="check"><input id="remove-files" type="checkbox"> Also delete the downloaded files</label>
+    <p id="remove-warn" class="error" hidden>This cannot be undone.</p>
+    <div class="actions">
+      <button id="remove-no" class="btn" value="cancel" type="submit" autofocus>Cancel</button>
+      <button id="remove-yes" class="btn danger" type="button">Remove</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="player">
+  <form method="dialog" class="player-head">
+    <p id="player-title" class="mono" translate="no"></p>
+    <button class="btn" type="submit">Close</button>
+  </form>
+  <p id="player-error" class="error" role="alert" hidden></p>
+  <video id="video" controls preload="metadata"></video>
+</dialog>
+</body>
+</html>
